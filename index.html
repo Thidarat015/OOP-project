@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ยานพาหนะ OOP</title>
+    
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1>🚗 ยานพาหนะ OOP</h1>
+        
+        <label>เลือกยานพาหนะ:</label>
+        <select id="vehicle_selector">
+            <option value="car">รถยนต์ (Car)</option>
+            <option value="motorcycle">มอเตอร์ไซค์ (Motorcycle)</option>
+            <option value="train">รถไฟ (Train)</option>
+            <option value="airplane">เครื่องบิน (Airplane)</option>
+        </select>
+        <br><br>
+
+        <button id="btn_sound">🔊 ส่งเสียง</button>
+
+        <div id="output"></div>
+        
+    </div>
+
+    <!-- ต้องเรียกไฟล์ vehicles.py -->
+    <script type="py" src="./vehicles.py"></script>
+
+</body>
+</html>
